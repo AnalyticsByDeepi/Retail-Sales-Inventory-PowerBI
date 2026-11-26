@@ -38,16 +38,16 @@ Analyzes revenue, pricing, discounts, competitor pricing, and weather-related sa
 ## 🖼️ Dashboard Screenshots
 
 ### Executive Overview
-![Executive Overview](screenshots/executive-overview.png)
+![Executive Overview](Screenshots/executive-overview.png)
 
 ### Inventory Intelligence
-![Inventory Intelligence](screenshots/inventory-intelligence.png)
+![Inventory Intelligence](Screenshots/inventory-intelligence.png)
 
 ### Demand & Sales Analysis
-![Demand & Sales Analysis](screenshots/demand-sales.png)
+![Demand & Sales Analysis](Screenshots/demand-sales.png)
 
 ### Pricing & Promotions Analysis
-![Pricing & Promotions Analysis](screenshots/pricing-promotions.png)
+![Pricing & Promotions Analysis](Screenshots/pricing-promotions.png)
 
 ## 📈 Key KPIs
 
