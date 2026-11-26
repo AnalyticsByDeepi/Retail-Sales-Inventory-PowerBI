@@ -35,7 +35,19 @@ Compares actual units sold with demand forecasts and evaluates forecast variance
 ### 4. Pricing & Promotions Analysis
 Analyzes revenue, pricing, discounts, competitor pricing, and weather-related sales patterns.
 
-> 📌 Dashboard screenshots will be added to this README after the final dashboard images are prepared.
+## 🖼️ Dashboard Screenshots
+
+### Executive Overview
+![Executive Overview](screenshots/executive-overview.png)
+
+### Inventory Intelligence
+![Inventory Intelligence](screenshots/inventory-intelligence.png)
+
+### Demand & Sales Analysis
+![Demand & Sales Analysis](screenshots/demand-sales.png)
+
+### Pricing & Promotions Analysis
+![Pricing & Promotions Analysis](screenshots/pricing-promotions.png)
 
 ## 📈 Key KPIs
 
