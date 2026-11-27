@@ -1,12 +1,12 @@
-# Retail Sales & Inventory Intelligence Dashboard
+# 📊 Retail Sales & Inventory Intelligence Dashboard
 
-## Project Overview
+## 📌 Project Overview
 
 The Retail Sales & Inventory Intelligence Dashboard is an interactive Power BI project designed to analyze retail sales, inventory levels, demand forecasting, pricing, discounts, and regional performance.
 
 The dashboard transforms retail inventory data into an interactive business intelligence solution that helps users monitor key performance indicators, identify sales and inventory patterns, evaluate demand forecast accuracy, and understand pricing-related factors.
 
-### Dashboard Pages
+### 📊 Dashboard Pages
 
 1. Executive Overview
 2. Inventory Intelligence
@@ -19,13 +19,13 @@ The dashboard transforms retail inventory data into an interactive business inte
 **Dataset:** Retail Store Inventory Forecasting Dataset  
 **Data Type:** Synthetic / Simulated Retail Data
 
-## Dataset
+## 📂 Dataset
 
 The project uses the **Retail Store Inventory Forecasting Dataset** from Kaggle.
 
 The dataset contains **73,100 records and 15 columns** covering retail sales, inventory, demand forecasting, pricing, promotions, weather conditions, and seasonality.
 
-### Dataset Columns
+### 📋 Dataset Columns
 
 | Column | Description |
 |---|---|
@@ -45,7 +45,7 @@ The dataset contains **73,100 records and 15 columns** covering retail sales, in
 | Competitor Pricing | Competitor product price |
 | Seasonality | Seasonal classification |
 
-## Data Quality Checks
+## 🔍 Data Quality Checks
 
 The dataset was reviewed before building the dashboard.
 
@@ -62,11 +62,11 @@ The following checks were performed:
 
 The dataset is synthetic/simulated retail data and is used for portfolio and business intelligence analysis.
 
-## Data Preparation
+## 🧹 Data Preparation
 
 The dataset was prepared in **Power Query** before creating the Power BI dashboard.
 
-### Data Type Changes
+### 🔢 Data Type Changes
 
 The following data types were applied:
 
@@ -86,7 +86,7 @@ The following data types were applied:
 - **Weather Condition** → Text
 - **Seasonality** → Text
 
-### Power Query Steps
+### ⚙️ Power Query Steps
 
 The main Power Query transformation steps were:
 
@@ -96,17 +96,17 @@ The main Power Query transformation steps were:
 4. Checked for blank and error values.
 5. Applied the transformations and loaded the prepared data into Power BI.
 
-## Data Model
+## 🗂️ Data Model
 
 The Power BI model uses a simple structure consisting of the main retail inventory table and a separate Date table.
 
-### Main Table
+### 📊 Main Table
 
 **retail_store_inventory**
 
 This is the primary fact table containing the retail sales, inventory, demand, pricing, and promotion data.
 
-### Date Table
+### 📅 Date Table
 
 A dedicated **DateTable** was created using DAX:
 
@@ -134,7 +134,7 @@ Month Number = MONTH(DateTable[Date])
 
 The **Month** column was sorted using **Month Number** to maintain the correct chronological order.
 
-### Relationship
+### 🔗 Relationship
 
 The following relationship was created:
 
@@ -144,11 +144,11 @@ The relationship is active and uses a single filter direction.
 
 This model enables consistent date-based filtering and analysis across all dashboard pages.
 
-## DAX Measures
+## 🧮 DAX Measures
 
 The following DAX measures were created to calculate key business metrics used throughout the dashboard.
 
-### Sales & Inventory Measures
+### 📦 Sales & Inventory Measures
 
 ```DAX
 Total Units Sold =
@@ -170,7 +170,7 @@ Total Demand Forecast =
 SUM(retail_store_inventory[Demand Forecast])
 ```
 
-### Average Measures
+### 📊 Average Measures
 
 ```DAX
 Average Inventory =
@@ -187,7 +187,7 @@ Average Price =
 AVERAGE(retail_store_inventory[Price])
 ```
 
-### Inventory & Forecast Measures
+### 📈 Inventory & Forecast Measures
 
 ```DAX
 Inventory Utilization % =
@@ -213,7 +213,7 @@ DIVIDE(
 )
 ```
 
-### Revenue & Pricing Measures
+### 💰 Revenue & Pricing Measures
 
 ```DAX
 Total Revenue =
@@ -254,7 +254,7 @@ DIVIDE(
 )
 ```
 
-### Stock Risk Measure
+### ⚠️ Stock Risk Measure
 
 ```DAX
 Stock Risk =
@@ -267,11 +267,11 @@ IF(
 
 These measures were used across the four dashboard pages to support KPI cards, charts, comparisons, forecasting analysis, inventory analysis, and pricing analysis.
 
-## Dashboard Pages
+## 📊 Dashboard Pages
 
 The Power BI report contains four interactive dashboard pages.
 
-### 1. Executive Overview
+### 1️⃣ Executive Overview
 
 The Executive Overview provides a high-level summary of retail performance.
 
@@ -290,7 +290,7 @@ The Executive Overview provides a high-level summary of retail performance.
 
 A Month slicer is provided for interactive filtering.
 
-### 2. Inventory Intelligence
+### 2️⃣ Inventory Intelligence
 
 This page focuses on inventory levels, sales activity, and ordering patterns.
 
@@ -308,7 +308,7 @@ This page focuses on inventory levels, sales activity, and ordering patterns.
 
 Month and Region slicers support interactive analysis.
 
-### 3. Demand & Sales Analysis
+### 3️⃣ Demand & Sales Analysis
 
 This page evaluates actual sales performance against demand forecasts.
 
@@ -326,7 +326,7 @@ This page evaluates actual sales performance against demand forecasts.
 
 A Month slicer allows users to analyze demand and sales for different periods.
 
-### 4. Pricing & Promotions Analysis
+### 4️⃣ Pricing & Promotions Analysis
 
 This page analyzes pricing, discounts, competitor pricing, and their relationship with sales.
 
@@ -344,24 +344,24 @@ This page analyzes pricing, discounts, competitor pricing, and their relationshi
 
 A Month slicer allows users to analyze pricing and sales performance over different periods.
 
-## Key Business Insights
+## 💡 Key Business Insights
 
 The dashboard analysis produced the following business insights:
 
-### Sales & Demand
+### 📈 Sales & Demand
 
 - Total Units Sold is approximately **10 million units**.
 - Total Demand Forecast is approximately **10.34 million units**.
 - Forecast Variance is approximately **-367.68K units**, indicating that actual units sold were lower than the forecast.
 - Forecast Accuracy is approximately **96.45%**, indicating relatively strong forecasting performance.
 
-### Inventory
+### 📦 Inventory
 
 - Inventory Utilization is approximately **49.72%** based on the defined utilization measure.
 - Inventory and sales patterns can be compared across categories, regions, and seasons to identify potential inventory optimization opportunities.
 - Units Ordered can be compared with Units Sold to identify differences between replenishment activity and actual sales.
 
-### Regional Performance
+### 🌎 Regional Performance
 
 Units Sold are relatively balanced across the four regions:
 
@@ -370,7 +370,7 @@ Units Sold are relatively balanced across the four regions:
 - **North:** approximately 2.48M units
 - **West:** approximately 2.47M units
 
-### Pricing & Revenue
+### 💰 Pricing & Revenue
 
 - Estimated Total Revenue is approximately **$550.23M**.
 - Average Price is approximately **$55.14**.
@@ -379,7 +379,7 @@ Units Sold are relatively balanced across the four regions:
 
 These metrics help evaluate the relationship between pricing, discounts, competitor pricing, and sales performance.
 
-## Business Recommendations
+## 🎯 Business Recommendations
 
 Based on the dashboard analysis, the following recommendations can support better retail decision-making:
 
@@ -401,7 +401,7 @@ Based on the dashboard analysis, the following recommendations can support bette
 6. **Use Time-Based Analysis for Planning**  
    Use monthly and daily sales patterns to support inventory planning, demand forecasting, and promotional decisions.
 
-   ## Metric Assumptions
+## 📏 Metric Assumptions
 
 The following assumptions were used while building and interpreting the dashboard:
 
@@ -412,7 +412,7 @@ The following assumptions were used while building and interpreting the dashboar
 - **Average Discount %** is calculated by converting the Discount field from whole-number percentage values into a percentage measure.
 - The dataset represents retail inventory snapshots across dates, stores, and products.
 
-## Project Limitations
+## ⚠️ Project Limitations
 
 - The dataset is **synthetic/simulated retail data**, so the results should not be treated as actual company performance.
 - The dataset does not contain a direct revenue field; therefore, revenue is estimated using Price × Units Sold.
@@ -420,7 +420,7 @@ The following assumptions were used while building and interpreting the dashboar
 - The analysis identifies patterns and relationships but does not establish causation.
 - Business recommendations should be validated against real operational and financial data before implementation.
 
-## Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - **Microsoft Power BI** — Dashboard development and data visualization
 - **Power Query** — Data preparation and transformation
@@ -429,7 +429,7 @@ The following assumptions were used while building and interpreting the dashboar
 - **Kaggle** — Dataset source
 - **VS Code** — Project documentation and project file management
 
-## Skills Demonstrated
+## 🎓 Skills Demonstrated
 
 This project demonstrates the following practical skills:
 
@@ -451,7 +451,7 @@ This project demonstrates the following practical skills:
 - Business recommendations
 - Analytical storytelling
 
-## Conclusion
+## 🏁 Conclusion
 
 The **Retail Sales & Inventory Intelligence Dashboard** transforms retail inventory and sales data into an interactive business intelligence solution using Microsoft Power BI.
 
@@ -462,4 +462,5 @@ The analysis helps identify important business patterns such as sales performanc
 This project demonstrates the ability to take a raw dataset, prepare and model the data, develop analytical measures, create an interactive dashboard, and convert analytical results into meaningful business insights and recommendations.
 
 **Project Role:** Junior Data Analyst / Power BI Developer  
-**Project Type:** Portfolio Business Intelligence Project
+**Project Type:** Portfolio Business Intelligence Project  
+**Author:** Deepika M
