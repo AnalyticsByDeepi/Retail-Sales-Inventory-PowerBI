@@ -1,4 +1,4 @@
-# 📊 Retail Sales & Inventory Intelligence Dashboard
+## 📊 Retail Sales & Inventory Intelligence Dashboard
 
 An interactive **Power BI dashboard** for analyzing retail sales, inventory, demand forecasts, pricing, discounts, and regional performance.
 
